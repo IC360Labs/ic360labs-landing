@@ -2,7 +2,7 @@
 
 Static articles for [https://ic360labs.ai/insights/](https://ic360labs.ai/insights/).
 
-The hub at `insights/index.html` is linked from the homepage top navigation. Article #1 is [From Surveillance to Safety Partner](https://ic360labs.ai/insights/from-surveillance-to-safety-partner.html).
+The hub at `insights/index.html` is linked from the homepage top navigation. Article #1 is [From Surveillance to Safety Partner](https://ic360labs.ai/insights/from-surveillance-to-safety-partner.html). Article #2 is [Why Governance Comes Before Scoring in AI Fleet Monitoring](https://ic360labs.ai/insights/why-governance-comes-before-scoring.html).
 
 ## Publish a new article
 
