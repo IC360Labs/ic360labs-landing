@@ -133,7 +133,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .insights-intro .section-lead+.section-lead{margin-top:14px}
 .pillars-4{grid-template-columns:repeat(4,1fr)}
 .cards-2{grid-template-columns:repeat(2,1fr)}
-.insights-list{grid-template-columns:minmax(0,720px)}
+.insights-list{grid-template-columns:repeat(2,minmax(0,1fr))}
 .product-logos-single{justify-content:flex-start;align-items:center;min-height:44px}
 .product-logos-single img{height:44px;width:auto;max-width:100%}
 .product-logos-single .pl-fleet,.product-logos-single .pl-cifu{width:auto}
@@ -157,6 +157,8 @@ nav a[aria-current="page"]{color:#fff}
 .article-body p,.article-body li{color:var(--ink);font-size:1.05rem}
 .article-body p+p,.article-body ul,.article-body ol,.article-body blockquote,.article-body figure,.article-body pre,.article-body table{margin-top:1.15em}
 .article-body h2{font-size:clamp(1.35rem,2.4vw,1.7rem);letter-spacing:-.02em;line-height:1.25;margin-top:2.1em}
+.article-body h2+p,.article-body h3+p{margin-top:1.15em}
+.article-body strong{font-weight:600}
 .article-body h3{font-size:1.15rem;letter-spacing:-.01em;margin-top:1.6em}
 .article-body a{color:var(--accent-dark);font-weight:600}
 .article-body a:hover{color:var(--navy)}
